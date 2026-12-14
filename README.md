@@ -14,3 +14,10 @@ A synthetic support-ticket priority scoring service exposed via a FastAPI API (`
 docker compose up --build --wait api
 docker compose run --rm --no-deps smoke
 docker compose down -v
+```
+
+## Training-program attribution
+
+This project was completed for the **Awlawiya | Software Engineering Practices for AI Systems** workshop, delivered by **SDAIA Academy** via **Learning Space** as a three-day program. Session: **December 2026**.
+
+Training-program reference: [SDAIA Academy on GitHub](https://github.com/SDAIAAcademy).
