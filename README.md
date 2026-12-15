@@ -63,15 +63,15 @@ docker compose down -v
 
 | Item | Link |
 |---|---|
-| Final notebook | `<link to notebooks/Awlawiya.ipynb>` |
+| Final notebook | https://github.com/ohoodanwar/awlawiya-ohoodanwar/blob/main/notebooks/Awlawiya.ipynb |
 | Reviewed pull request | https://github.com/ohoodanwar/awlawiya-ohoodanwar/pull/1 |
 | Intended red run (threshold `>` 0.5) | https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49506183476 |
-| Green run after the fix | `<run link>` |
-| Compose evidence (run, `127.0.0.1:8081`, image title, 200/422) | `<run link>` |
-| Release and tag | `<release link, e.g. v1.0.0>` |
-| Tag run (publish + temporary staging) | `<run link>` |
-| GHCR image with digest | `ghcr.io/ohoodanwar/awlawiya-ohoodanwar@sha256:<full digest>` |
-| Run containing `awlawiya-stage-3` | `<run link>` |
+| Green run after the fix | https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49523498173/job/152468894375 |
+| Compose evidence (run, `127.0.0.1:8081`, image title, 200/422) | https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49278373888/job/151614436977 |
+| Release and tag | https://github.com/ohoodanwar/awlawiya-ohoodanwar/releases/tag/v1.0.0 |
+| Tag run (publish + temporary staging) | https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49540558298 |
+| GHCR image with digest | `ghcr.io/ohoodanwar/awlawiya-ohoodanwar@sha256:baadd997399b15bfb18d5bdec940791d3f19b3825823544ef2890930ceee56ac` |
+| Run containing `awlawiya-stage-3` | https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49540558298 |
 
 ## Progress log
 
