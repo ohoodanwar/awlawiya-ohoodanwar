@@ -23,6 +23,11 @@ Decision rule: `score >= 0.5` -> `high`, otherwise `normal`.
 | `POST /v1/predict` | 200 valid request, 422 invalid input, 503 valid request but model unusable |
 | `GET /openapi.json` | machine-readable contract |
 
+### 422 vs 503 on `/v1/predict`
+
+- **422 (invalid request):** the payload fails schema, type or range validation (missing or extra fields, a non-integer `followups` such as `0.5`, or out-of-range values such as `followups = 31` or `hours_open = 721`). The model is not consulted.
+- **503 (model unavailable):** the payload is valid, but the scoring model is not loaded or is invalid. The service refuses to return a fake prediction. `/health` still returns 200 and `/ready` returns 503 in this state.
+
 ### Example
 
 Request:
@@ -77,11 +82,13 @@ docker compose down -v
 
 - **Day 1 (STAGE 1):** built the API, added the `followups: 0.5` -> 422 test.
 - **Day 2 (STAGE 2):** Dockerfile with non-root user and image title, `compose.yaml` on `127.0.0.1:8081`, real HTTP smoke in Compose.
-- **Day 3 (STAGE 3):** added the `Compile Python source` step, ran the intended threshold failure and fixed it, peer review in PR #1, tagged release, image checked by digest in temporary staging.
+- **Day 3 (STAGE 3):** added the `Compile Python source` step, ran the intended threshold failure and fixed it, peer review in PR #1 (posted after the merge), tagged release `v1.0.0`, image checked by digest in temporary staging.
+- **Follow-up after review:** added boundary tests (`followups = 31`, `hours_open = 721` return 422) and documented 422 vs 503 (self-review note on PR #1; 16 tests passing).
 
 ## Limits
 
 Synthetic data and cases only. The tests prove the service's behavior on training cases; they do not prove model accuracy, fairness, or production readiness.
+
 
 ## Training-program attribution
 
