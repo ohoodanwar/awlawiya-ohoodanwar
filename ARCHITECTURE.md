@@ -53,7 +53,7 @@ Actions checks: compile Python source, pytest, Ruff (lint and format), mypy, Com
 ## 5. Where things live
 
 - **Editable source:** `notebooks/Awlawiya.ipynb`, with `.github/workflows/workshop.yml`, `README.md`, `ARCHITECTURE.md`, `REVIEW.md`.
-- **Generated runtime files:** the app, model, tests, `Dockerfile`, `compose.yaml` are produced by GitHub Actions from the marked notebook cells and uploaded as the `awlawiya-stage-3` artifact (run: `<run link>`). They are not copied into the repository root by hand.
+- **Generated runtime files:** the app, model, tests, `Dockerfile`, `compose.yaml` are produced by GitHub Actions from the marked notebook cells and uploaded as the `awlawiya-stage-3` artifact (run: https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49540558298). They are not copied into the repository root by hand.
 
 ## 6. Limitations
 
