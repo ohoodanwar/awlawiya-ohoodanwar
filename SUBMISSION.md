@@ -60,3 +60,27 @@ Actions run containing awlawiya-stage-3:
 One engineering decision:
 One limitation before production:
 ```
+
+
+---
+
+## My handoff (ohoodanwar)
+
+```text
+Name or learner ID: ohoodanwar
+My GitHub repository: https://github.com/ohoodanwar/awlawiya-ohoodanwar
+Final main commit SHA (last verified commit before this handoff file): 43df0d701febb93df0629cd3db2f43c6af924e88
+Final notebook: https://github.com/ohoodanwar/awlawiya-ohoodanwar/blob/main/notebooks/Awlawiya.ipynb
+README: https://github.com/ohoodanwar/awlawiya-ohoodanwar/blob/main/README.md
+ARCHITECTURE.md: https://github.com/ohoodanwar/awlawiya-ohoodanwar/blob/main/ARCHITECTURE.md
+Reviewed pull request: https://github.com/ohoodanwar/awlawiya-ohoodanwar/pull/1 (human review by Lujain, posted after the merge; plus a self-review follow-up note, clearly labeled as not external)
+Expected red Actions run: https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49506183476
+Repaired green Actions run: https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49523498173/job/152468894375
+Compose verification (run URL, commit SHA, HTTP smoke result, host port mapping, image title): https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49540558298 | SHA 28464a0bc6e6a7ed84fdfa05431538dd4908e887 | Verify workshop job succeeded (includes Run Compose acceptance and Verify the Day 2 port and image label) | host 127.0.0.1:8081 | title "Awlawiya workshop - Ohood"
+Release and tag: https://github.com/ohoodanwar/awlawiya-ohoodanwar/releases/tag/v1.0.0
+Staging run and HTTP smoke result: https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49540558298 | HTTP acceptance passed for ghcr.io/ohoodanwar/awlawiya-ohoodanwar@sha256:baadd997399b15bfb18d5bdec940791d3f19b3825823544ef2890930ceee56ac
+Exact GHCR image reference with @sha256: ghcr.io/ohoodanwar/awlawiya-ohoodanwar@sha256:baadd997399b15bfb18d5bdec940791d3f19b3825823544ef2890930ceee56ac
+Actions run containing awlawiya-stage-3: https://github.com/ohoodanwar/awlawiya-ohoodanwar/actions/runs/49540558298
+One engineering decision: Kept scoring and the priority rule separate from the FastAPI and settings layer, and published the image referenced by its @sha256 digest so the exact tested image is what runs in temporary staging.
+One limitation before production: Everything was verified on a synthetic model and data in a temporary environment; production would need approved data and model artifacts, observability, and security hardening.
+```
