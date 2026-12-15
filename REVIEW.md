@@ -1,1 +1,1 @@
-Reviewer decision: pending
+Reviewer decision: accept
