@@ -1,1 +1,1 @@
-Reviewer decision: accept
+Review decision: accept
